@@ -1,10 +1,10 @@
 {
   "name": "fileOO",
-  "version": "0.8.7",
-  "build": "20261124.1724",
+  "version": "0.8.8",
+  "build": "20261130.2128",
   "url": "fileOO-latest.zip",
   "file": "fileOO-latest.zip",
-  "sha256": "cbd4f44ef2d0ce52a986a9ca00503af84c03b905bbb4fc4b0a58de32e96c4d35",
-  "size": 2189087,
-  "notes": "Las carpetas se actualizan solas al instante, como en el Finder (también en red y nube). Soltar carpetas o migas de la barra de ruta en la tira de pestañas las abre en pestañas nuevas."
+  "sha256": "e48b05e2ae75d297f90fccc424b22daa7ef04455837309a1b548019f420e86fa",
+  "size": 2269548,
+  "notes": "Servidores: conexiones guardadas SMB, AFP y NFS (⌘K y sección Servidores en la barra lateral). Ajustar ancho de columnas. Tras renombrar, el foco vuelve a la lista."
 }
