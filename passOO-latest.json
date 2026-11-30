@@ -1,10 +1,10 @@
 {
   "name": "passOO",
-  "version": "0.12.2",
-  "build": "20261130.1126",
+  "version": "0.12.3",
+  "build": "20261130.1146",
   "url": "passOO-latest.zip",
   "file": "passOO-latest.zip",
-  "sha256": "2a0edb1ad9324dc89bcc7e77e4af6736ace6e69fbd0bf635e5b754b2f193cfa9",
-  "size": 15232874,
-  "notes": "Alfred: ⌘↩ abre la entrada en passOO; ⌃↩ copia el usuario."
+  "sha256": "69478c81cbe08ca7c25d63ebfa938abd810b2c688617e9906715cccee1336054",
+  "size": 15234744,
+  "notes": ""
 }
