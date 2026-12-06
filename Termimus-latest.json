@@ -1,0 +1,10 @@
+{
+  "name": "Termimus",
+  "version": "0.10.0",
+  "build": "20261206.2137",
+  "url": "Termimus-latest.zip",
+  "file": "Termimus-latest.zip",
+  "sha256": "6eb82b74e015cf8fd4bbade57eeb3a86cdda437f43bbc2f53a5bc4b30169ebff",
+  "size": 22309336,
+  "notes": "Fork de Termimus 0.10.0: Cmd+W cierra la pestaña activa y snippet automático al conectar por host."
+}
