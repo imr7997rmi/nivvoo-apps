@@ -1,10 +1,10 @@
 {
   "name": "fileOO",
-  "version": "0.8.8",
-  "build": "20261130.2128",
+  "version": "0.9.0",
+  "build": "20261207.0954",
   "url": "fileOO-latest.zip",
   "file": "fileOO-latest.zip",
-  "sha256": "e48b05e2ae75d297f90fccc424b22daa7ef04455837309a1b548019f420e86fa",
-  "size": 2269548,
-  "notes": "Servidores: conexiones guardadas SMB, AFP y NFS (⌘K y sección Servidores en la barra lateral). Ajustar ancho de columnas. Tras renombrar, el foco vuelve a la lista."
+  "sha256": "d2005fdf4b2188e123b17ca7f4a697eeccecd20018b8fd2efab230e315d12019",
+  "size": 2342355,
+  "notes": "Servidores (SMB, AFP, NFS, SFTP, FTP, WebDAV) en Ajustes y en la barra lateral. Descomprimir RAR, 7z, ISO y más, con foco en lo descomprimido. Fechas siempre legibles y ajuste de columnas. Expulsar más fiable (USB, imágenes de disco)."
 }
