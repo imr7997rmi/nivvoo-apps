@@ -1,10 +1,10 @@
 {
   "name": "fileOO",
-  "version": "0.9.1",
-  "build": "20261209.1438",
+  "version": "0.9.2",
+  "build": "20261209.1446",
   "url": "fileOO-latest.zip",
   "file": "fileOO-latest.zip",
-  "sha256": "d4f5619ed590ebb8bcc6c5d59216d9f513b6e6ceb588b89763eb8f30f79a093a",
-  "size": 2344881,
-  "notes": "Soltar archivos en la barra de ruta para moverlos. La barra de ruta ya no se queda atascada con el campo de edición. Icono de Descargas corregido."
+  "sha256": "303368a381f3d17773883a7885e703770d89b541c7204a5b870b73f4ca95de42",
+  "size": 2348415,
+  "notes": "Las actualizaciones piden permiso de administrador si hace falta (Macs con varios usuarios) y avisan si no se pudieron instalar."
 }
