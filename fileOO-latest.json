@@ -1,10 +1,10 @@
 {
   "name": "fileOO",
-  "version": "0.9.0",
-  "build": "20261207.0954",
+  "version": "0.9.1",
+  "build": "20261209.1438",
   "url": "fileOO-latest.zip",
   "file": "fileOO-latest.zip",
-  "sha256": "d2005fdf4b2188e123b17ca7f4a697eeccecd20018b8fd2efab230e315d12019",
-  "size": 2342355,
-  "notes": "Servidores (SMB, AFP, NFS, SFTP, FTP, WebDAV) en Ajustes y en la barra lateral. Descomprimir RAR, 7z, ISO y más, con foco en lo descomprimido. Fechas siempre legibles y ajuste de columnas. Expulsar más fiable (USB, imágenes de disco)."
+  "sha256": "d4f5619ed590ebb8bcc6c5d59216d9f513b6e6ceb588b89763eb8f30f79a093a",
+  "size": 2344881,
+  "notes": "Soltar archivos en la barra de ruta para moverlos. La barra de ruta ya no se queda atascada con el campo de edición. Icono de Descargas corregido."
 }
