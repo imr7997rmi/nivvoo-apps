@@ -1,10 +1,10 @@
 {
   "name": "fileOO",
-  "version": "0.9.8",
-  "build": "20261211.1947",
+  "version": "0.9.9",
+  "build": "20261211.1951",
   "url": "fileOO-latest.zip",
   "file": "fileOO-latest.zip",
-  "sha256": "b864e63fc73cad9c2b85357324b7a1e2fbb21c4544f9c14c7b7d28db1b2d7d3c",
-  "size": 2393404,
-  "notes": "- Filtro: ⌘F lo cierra, Esc lo cierra también desde la lista y se esconde solo si se queda vacío."
+  "sha256": "00264fcb6d056f9d5a5e29d975c2a855c9b94be6857c46db5d925bff16e156be",
+  "size": 2398906,
+  "notes": "- Pegar como archivo: el .txt se llama como la primera frase del texto pegado."
 }
