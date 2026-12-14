@@ -1,10 +1,10 @@
 {
   "name": "fileOO",
-  "version": "0.9.9",
-  "build": "20261211.1951",
+  "version": "0.10.0",
+  "build": "20261214.1552",
   "url": "fileOO-latest.zip",
   "file": "fileOO-latest.zip",
-  "sha256": "00264fcb6d056f9d5a5e29d975c2a855c9b94be6857c46db5d925bff16e156be",
-  "size": 2398906,
-  "notes": "- Pegar como archivo: el .txt se llama como la primera frase del texto pegado."
+  "sha256": "fbe93b0fda9d037861faad1ddfccfdc1038ad386db757b2ef034b621a95348b1",
+  "size": 2464630,
+  "notes": "- Barra lateral: nuevo grupo Red con los equipos de la red local (Bonjour): clic para conectar a sus carpetas compartidas, botón de Compartir pantalla, SSH y guardar en Servidores.\n- Expulsar: dice qué app tiene la unidad en uso y permite forzar la expulsión; los equipos de Red conectados se pueden expulsar."
 }
