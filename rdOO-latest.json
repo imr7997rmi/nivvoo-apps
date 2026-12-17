@@ -1,10 +1,10 @@
 {
   "name": "rdOO",
-  "version": "0.7.1",
-  "build": "20261127.2035",
+  "version": "0.8.0",
+  "build": "20261217.0757",
   "url": "rdOO-latest.zip",
   "file": "rdOO-latest.zip",
-  "sha256": "ba40c525c294db54dcab246c8f596dc8617152eb2fd9e1dcf9e032889389e580",
-  "size": 16921194,
-  "notes": "Ajustes › General: exportar e importar conexiones y usuarios."
+  "sha256": "7c35449bc35fd19fcaf5f0f30358a4041a5184ba1ab0d6bce2e494168378fad3",
+  "size": 16964418,
+  "notes": "Copiar y pegar archivos y carpetas entre el Mac y Windows."
 }
