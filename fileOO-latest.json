@@ -1,10 +1,10 @@
 {
   "name": "fileOO",
-  "version": "0.10.0",
-  "build": "20261214.1552",
+  "version": "0.10.1",
+  "build": "20261217.0841",
   "url": "fileOO-latest.zip",
   "file": "fileOO-latest.zip",
-  "sha256": "fbe93b0fda9d037861faad1ddfccfdc1038ad386db757b2ef034b621a95348b1",
-  "size": 2464630,
-  "notes": "- Barra lateral: nuevo grupo Red con los equipos de la red local (Bonjour): clic para conectar a sus carpetas compartidas, botón de Compartir pantalla, SSH y guardar en Servidores.\n- Expulsar: dice qué app tiene la unidad en uso y permite forzar la expulsión; los equipos de Red conectados se pueden expulsar."
+  "sha256": "754accea9e6e5e36e2060fc745c71e974a9936d29aa32f5472d461ff9333ff00",
+  "size": 2469873,
+  "notes": "- Descomprimir: el archivo comprimido se mueve a la papelera al terminar (opción en Ajustes › General, activada por defecto).\n- Ubicaciones: ya no salen las unidades de otros usuarios del Mac a las que no se puede entrar (p. ej. su pCloud).\n- Barra lateral: icono de Escritorio fijo y carpetas siempre alineadas."
 }
