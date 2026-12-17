@@ -1,10 +1,10 @@
 {
   "name": "passOO",
-  "version": "0.12.3",
-  "build": "20261217.0531",
+  "version": "0.13.0",
+  "build": "20261217.0619",
   "url": "passOO-latest.zip",
   "file": "passOO-latest.zip",
-  "sha256": "2e5d2a77b431f156fb15351d43b625fe8d15a99f41269e395c4d3e17df6b638d",
-  "size": 15231429,
+  "sha256": "8131d43442213ed4fbdb3ad5747e2b8ef75823042d71dd3e78fb19516264b839",
+  "size": 15328261,
   "notes": ""
 }
