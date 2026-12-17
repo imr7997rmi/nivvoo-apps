@@ -1,10 +1,10 @@
 {
   "name": "langOO",
   "version": "0.3.1",
-  "build": "20261217.0710",
+  "build": "20261217.0712",
   "url": "langOO-latest.zip",
   "file": "langOO-latest.zip",
-  "sha256": "53ad9c9532175d3d8a80c5a56abb69a9669c72e5fa4fab489fd60fd40658f195",
-  "size": 14179134,
+  "sha256": "bf6bedb3d5ecb29c521ec93bb545a5a390805aa6f08b7ef38a38031f2c5c997b",
+  "size": 14179138,
   "notes": ""
 }
