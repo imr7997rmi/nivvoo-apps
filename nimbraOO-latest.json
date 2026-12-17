@@ -1,10 +1,10 @@
 {
   "name": "nimbraOO",
-  "version": "0.1.69",
-  "build": "20261217.1320",
+  "version": "0.1.70",
+  "build": "20261217.1632",
   "url": "nimbraOO-latest.zip",
   "file": "nimbraOO-latest.zip",
-  "sha256": "e9294fca833b2cf896eeb1b0ee42a75e4c7fe6532dbf059d6edcd997cad3f529",
-  "size": 72631652,
-  "notes": "Primera versión de nimbraOO: enlaces públicos de Nextcloud al soltar archivos de la carpeta sincronizada; la copia de Ajustes incluye las fotos elegidas para cada cuenta; actualizaciones desde Nivvoo Apps."
+  "sha256": "169ada67b2d9a4497c3e8aae6c185e2230a78954068a6e9a1407e78b42a00819",
+  "size": 72663225,
+  "notes": "nimbraOO sobre Nimbra 0.1.70: enlaces públicos de Nextcloud al soltar archivos de la carpeta sincronizada; la copia de Ajustes incluye las fotos elegidas para cada cuenta; actualizaciones desde Nivvoo Apps."
 }
