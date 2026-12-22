@@ -1,10 +1,10 @@
 {
   "name": "Termimus",
   "version": "0.10.0",
-  "build": "20261222.1615",
+  "build": "20261222.1908",
   "url": "Termimus-latest.zip",
   "file": "Termimus-latest.zip",
-  "sha256": "6e6150e2f4258e40df05703d2afcdfae2c2209413d4ea341f7263eff45f32ad0",
-  "size": 22341848,
-  "notes": "Copiar desde tmux/vim (OSC 52) al portapapeles del Mac."
+  "sha256": "0cf89f880a7930320f9e418fb8a87170ab5e4fbb74db502c9b75ef1aef910e90",
+  "size": 22341784,
+  "notes": "Sin sonido del sistema al copiar desde tmux."
 }
