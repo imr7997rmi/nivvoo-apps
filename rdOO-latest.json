@@ -1,10 +1,10 @@
 {
   "name": "rdOO",
-  "version": "0.8.1",
-  "build": "20261223.0918",
+  "version": "0.8.2",
+  "build": "20261223.1746",
   "url": "rdOO-latest.zip",
   "file": "rdOO-latest.zip",
-  "sha256": "257e87767cb2223c8f2695009f994d5007dd72ba27b64fcdef63516a602d0fba",
-  "size": 16968555,
-  "notes": "Las conexiones aparecen solas al encender el Mac, aunque iCloud Drive tarde en sincronizar."
+  "sha256": "50e165e987c2053eda4e3ab640e90765816afaedd970720eb462e2532ba1dac5",
+  "size": 16969678,
+  "notes": "Las conexiones ya no desaparecen al encender o despertar el Mac: rdOO guarda una copia local."
 }
