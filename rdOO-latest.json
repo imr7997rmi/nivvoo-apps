@@ -1,10 +1,10 @@
 {
   "name": "rdOO",
-  "version": "0.8.0",
-  "build": "20261217.0757",
+  "version": "0.8.1",
+  "build": "20261223.0918",
   "url": "rdOO-latest.zip",
   "file": "rdOO-latest.zip",
-  "sha256": "7c35449bc35fd19fcaf5f0f30358a4041a5184ba1ab0d6bce2e494168378fad3",
-  "size": 16964418,
-  "notes": "Copiar y pegar archivos y carpetas entre el Mac y Windows."
+  "sha256": "257e87767cb2223c8f2695009f994d5007dd72ba27b64fcdef63516a602d0fba",
+  "size": 16968555,
+  "notes": "Las conexiones aparecen solas al encender el Mac, aunque iCloud Drive tarde en sincronizar."
 }
