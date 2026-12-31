@@ -1,0 +1,24 @@
+{
+  "servers" : [
+    {
+      "address" : "https://ani.mikunet.vantomachines.com",
+      "name" : "mikuNET (Nivvoo)"
+    },
+    {
+      "address" : "https://mac-ani.jkcoxson.com",
+      "name" : "jkcoxson"
+    },
+    {
+      "address" : "https://anisette.wedotstud.io",
+      "name" : "WE. Studio"
+    },
+    {
+      "address" : "https://ani.sidestore.zip",
+      "name" : "SideStore (.zip)"
+    },
+    {
+      "address" : "https://new.ani.sidestore.io",
+      "name" : "SideStore (New)"
+    }
+  ]
+}
